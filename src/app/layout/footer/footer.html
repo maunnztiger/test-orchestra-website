@@ -1,1 +1,47 @@
-<p>footer works!</p>
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div class="footer-brand">
+        <a routerLink="/" class="logo">
+          Test<span>Orchestra</span>
+        </a>
+
+        <p>
+          Open-source test automation with
+          Markdown, Playwright and TypeScript.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Resources</h3>
+
+        <a routerLink="/getting-started">Getting Started</a>
+        <a routerLink="/documentation">Documentation</a>
+        <a routerLink="/examples">Examples</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Project</h3>
+
+        <a routerLink="/about">About</a>
+        <a routerLink="/roadmap">Roadmap</a>
+
+        <a
+          href="https://github.com/maunnztiger/test-orchestra"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {{ currentYear }} TestOrchestra</p>
+    </div>
+
+  </div>
+</footer>
