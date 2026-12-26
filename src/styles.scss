@@ -1,1 +1,99 @@
-/* You can add global styles to this file, and also import other style files */
+/* ==========================================
+   TestOrchestra – Global Styles
+   ========================================== */
+
+:root {
+  /* Background */
+  --color-background: #0b1120;
+  --color-surface: #111827;
+  --color-surface-light: #1e293b;
+
+  /* Text */
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+
+  /* Accent */
+  --color-primary: #34d399;
+  --color-primary-hover: #10b981;
+  --color-secondary: #22d3ee;
+
+  /* Borders */
+  --color-border: #283548;
+
+  /* Typography */
+  --font-primary: 'Inter', 'Segoe UI', sans-serif;
+  --font-code: 'JetBrains Mono', monospace;
+
+  /* Layout */
+  --max-width: 1280px;
+  --border-radius: 8px;
+
+  /* Animation */
+  --transition: 0.2s ease;
+
+  color-scheme: dark;
+}
+
+/* Global Reset */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+code,
+pre {
+  font-family: var(--font-code);
+}
+
+/* Shared Layout */
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: 24px;
+}

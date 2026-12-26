@@ -1,0 +1,132 @@
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header {
+  background-color: rgba(11, 17, 32, 0.95);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(12px);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  gap: 32px;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+
+  span {
+    color: var(--color-primary);
+  }
+}
+
+/* Navigation */
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  a {
+    position: relative;
+    color: var(--color-text-secondary);
+    font-size: 15px;
+    font-weight: 500;
+    transition: color var(--transition);
+
+    &:hover {
+      color: var(--color-text-primary);
+    }
+
+    &.active {
+      color: var(--color-primary);
+    }
+  }
+}
+
+/* Header Actions */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.github-link {
+  color: var(--color-text-primary);
+  font-size: 15px;
+  font-weight: 500;
+
+  &:hover {
+    color: var(--color-primary);
+  }
+}
+
+/* Primary Button */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: var(--border-radius);
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition),
+    transform var(--transition);
+
+  &:hover {
+    background-color: var(--color-primary-hover);
+    color: var(--color-background);
+    transform: translateY(-2px);
+  }
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1000px) {
+  .header-content {
+    flex-wrap: wrap;
+    padding-block: 16px;
+    gap: 16px;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .header-content {
+    justify-content: center;
+  }
+
+  .header-actions {
+    gap: 16px;
+  }
+
+  .navigation a {
+    font-size: 13px;
+  }
+}
