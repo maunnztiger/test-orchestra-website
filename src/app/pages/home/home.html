@@ -1,1 +1,83 @@
-<p>home works!</p>
+<section class="hero">
+  <div class="container hero-content">
+
+    <!-- Hero Information -->
+    <div class="hero-text">
+
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Open Source Test Automation
+      </div>
+
+      <h1>
+        Write tests in
+        <span>Markdown.</span>
+        Execute with
+        <span>Playwright.</span>
+        Orchestrate everything.
+      </h1>
+
+      <p class="hero-description">
+        TestOrchestra is an open-source test automation framework
+        that combines human-readable Markdown scenarios with
+        the power of Playwright and TypeScript.
+      </p>
+
+      <div class="hero-actions">
+        <a routerLink="/getting-started" class="btn-primary">
+          Get Started →
+        </a>
+
+        <a
+          href="https://github.com/maunnztiger/test-orchestra"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary"
+        >
+          View on GitHub
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Code Window -->
+    <div class="code-window">
+
+      <div class="window-header">
+        <div class="window-controls">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+
+        <span class="filename">filters.md</span>
+      </div>
+
+      <div class="code-content">
+        <pre><code><span class="comment"># Feature: Product Filtering</span>
+
+<span class="comment">## Scenario: Sort products</span>
+
+<span class="keyword">GEGEBEN</span> ich öffne die Startseite
+<span class="keyword">WENN</span> ich mich als Benutzer anmelde
+<span class="keyword">UND</span> ich die Filterung <span class="string">"A to Z"</span> auswähle
+<span class="keyword">DANN</span> werden die Produkte sortiert</code></pre>
+      </div>
+
+      <!-- Example Terminal Output -->
+      <div class="terminal">
+        <div class="terminal-title">TERMINAL · EXAMPLE OUTPUT</div>
+
+        <div class="terminal-output">
+          <p>✓ Feature passed</p>
+          <p>✓ 1 Scenario passed</p>
+          <p>✓ 4 Steps passed</p>
+
+          <p class="duration">Duration: 1.24s</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
