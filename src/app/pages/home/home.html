@@ -81,3 +81,39 @@
 
   </div>
 </section>
+<!-- Features Section -->
+
+<section class="features">
+  <div class="container">
+
+    <div class="section-header">
+
+      <span class="section-label">
+        FRAMEWORK FEATURES
+      </span>
+
+      <h2>
+        Why <span>TestOrchestra?</span>
+      </h2>
+
+      <p>
+        Built for developers and testers who value
+        simplicity, readability and flexibility.
+      </p>
+
+    </div>
+
+    <div class="features-grid">
+
+      @for (feature of features; track feature.title) {
+        <app-feature-card
+          [title]="feature.title"
+          [description]="feature.description"
+          [icon]="feature.icon"
+        />
+      }
+
+    </div>
+
+  </div>
+</section>
