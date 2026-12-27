@@ -1,1 +1,78 @@
-<p>roadmap works!</p>
+<section class="roadmap">
+  <div class="container">
+    <article class="roadmap-content">
+
+      <!-- Introduction -->
+
+      <header class="roadmap-header">
+        <span class="section-label">
+          PROJECT ROADMAP
+        </span>
+
+        <h1>
+          Where we're
+          <span>heading.</span>
+        </h1>
+
+        <p>
+          Follow the development of TestOrchestra,
+          explore completed milestones and discover
+          what we are working on next.
+        </p>
+      </header>
+
+      <!-- Roadmap Groups -->
+
+      @for (group of roadmap; track group.status) {
+        <section
+          class="roadmap-group"
+          [class]="group.status"
+        >
+
+          <div class="group-header">
+
+            <span class="status-dot"></span>
+
+            <h2>{{ group.title }}</h2>
+
+            <span class="item-count">
+              {{ group.items.length }}
+            </span>
+
+          </div>
+
+          <div class="roadmap-items">
+
+            @for (item of group.items; track item.title) {
+              <article class="roadmap-item">
+
+                <div class="timeline-marker"></div>
+
+                <div class="item-content">
+                  <h3>{{ item.title }}</h3>
+                  <p>{{ item.description }}</p>
+                </div>
+
+              </article>
+            }
+
+          </div>
+
+        </section>
+      }
+
+      <!-- Information -->
+
+      <div class="info-box">
+        <strong>About this roadmap</strong>
+
+        <p>
+          TestOrchestra is actively evolving.
+          Planned features and priorities may change
+          as the project develops.
+        </p>
+      </div>
+
+    </article>
+  </div>
+</section>
