@@ -1,1 +1,116 @@
-<p>examples works!</p>
+<section class="examples">
+  <div class="container">
+    <article class="examples-content">
+
+      <!-- Introduction -->
+
+      <header class="examples-header">
+        <span class="section-label">
+          PRACTICAL EXAMPLES
+        </span>
+
+        <h1>
+          Learn by
+          <span>example.</span>
+        </h1>
+
+        <p>
+          Explore real-world test scenarios from the
+          TestOrchestra repository. Discover how Markdown
+          can describe executable browser tests of
+          increasing complexity.
+        </p>
+      </header>
+
+      <!-- Language Information -->
+
+      <div class="info-box">
+        <strong>About these examples</strong>
+
+        <p>
+          The scenarios below use the original German
+          BDD keywords and step descriptions from the
+          TestOrchestra repository.
+        </p>
+      </div>
+
+      <!-- Examples -->
+
+      @for (example of examples; track example.filename; let i = $index) {
+
+        <section class="example">
+
+          <div class="example-header">
+
+            <span class="example-number">
+              EXAMPLE 0{{ i + 1 }}
+            </span>
+
+            <span
+              class="difficulty"
+              [class.beginner]="example.difficulty === 'Beginner'"
+              [class.intermediate]="example.difficulty === 'Intermediate'"
+              [class.advanced]="example.difficulty === 'Advanced'"
+            >
+              {{ example.difficulty }}
+            </span>
+
+          </div>
+
+          <h2>{{ example.title }}</h2>
+
+          <p class="description">
+            {{ example.description }}
+          </p>
+
+          <!-- Concepts -->
+
+          <div class="concepts">
+            @for (concept of example.concepts; track concept) {
+              <span class="concept">
+                {{ concept }}
+              </span>
+            }
+          </div>
+
+          <!-- Markdown Preview -->
+
+          <div class="code-window">
+
+            <div class="window-header">
+
+              <div class="window-controls">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+
+              <span class="filename">
+                scenarios/{{ example.filename }}
+              </span>
+
+            </div>
+
+            <div class="code-content">
+              <pre><code>{{ example.scenario }}</code></pre>
+            </div>
+
+          </div>
+
+          <!-- Execution -->
+
+          <div class="execution">
+
+            <h3>Run this example</h3>
+
+            <pre><code>{{ example.command }}</code></pre>
+
+          </div>
+
+        </section>
+
+      }
+
+    </article>
+  </div>
+</section>

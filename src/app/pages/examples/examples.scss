@@ -1,0 +1,300 @@
+:host {
+  display: block;
+}
+
+/* Layout */
+
+.examples {
+  padding-block: 96px;
+}
+
+.examples-content {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.examples-header {
+  margin-bottom: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Typography */
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 20px;
+
+  color: var(--color-primary);
+  font-family: var(--font-code);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin-bottom: 24px;
+
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 800;
+  letter-spacing: -2px;
+
+  span {
+    color: var(--color-primary);
+  }
+}
+
+.examples-header p {
+  max-width: 800px;
+
+  color: var(--color-text-secondary);
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+/* Information Box */
+
+.info-box {
+  margin-bottom: 72px;
+  padding: 24px;
+
+  background-color: rgba(52, 211, 153, 0.05);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 8px;
+
+  strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+  }
+
+  p {
+    color: var(--color-text-secondary);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+}
+
+/* Example Sections */
+
+.example {
+  margin-bottom: 80px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--color-border);
+
+  &:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+
+.example-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin-bottom: 16px;
+}
+
+.example-number {
+  color: var(--color-text-secondary);
+  font-family: var(--font-code);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  margin-bottom: 20px;
+
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.description {
+  max-width: 800px;
+  margin-bottom: 24px;
+
+  color: var(--color-text-secondary);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Difficulty Badges */
+
+.difficulty {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 4px 12px;
+  border-radius: 20px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.beginner {
+  background-color: rgba(52, 211, 153, 0.1);
+  color: #34d399;
+}
+
+.intermediate {
+  background-color: rgba(251, 191, 36, 0.1);
+  color: #fbbf24;
+}
+
+.advanced {
+  background-color: rgba(192, 132, 252, 0.1);
+  color: #c084fc;
+}
+
+/* Concept Tags */
+
+.concepts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  margin-bottom: 32px;
+}
+
+.concept {
+  padding: 6px 12px;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+/* Code Window */
+
+.code-window {
+  overflow: hidden;
+
+  background-color: #0d1424;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+.window-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  padding: 16px 22px;
+
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.window-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red {
+  background-color: #ff5f57;
+}
+
+.yellow {
+  background-color: #ffbd2e;
+}
+
+.green {
+  background-color: #28c840;
+}
+
+.filename {
+  color: var(--color-text-secondary);
+  font-family: var(--font-code);
+  font-size: 13px;
+}
+
+.code-content {
+  padding: 28px;
+  overflow-x: auto;
+
+  pre {
+    margin: 0;
+  }
+
+  code {
+    color: var(--color-text-primary);
+    font-family: var(--font-code);
+    font-size: 14px;
+    line-height: 1.9;
+  }
+}
+
+/* Execution Commands */
+
+.execution {
+  margin-top: 32px;
+
+  h3 {
+    margin-bottom: 16px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  pre {
+    margin: 0;
+    padding: 20px 24px;
+
+    overflow-x: auto;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+  }
+
+  code {
+    color: var(--color-primary);
+    font-family: var(--font-code);
+    font-size: 15px;
+  }
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+  .examples {
+    padding-block: 48px;
+  }
+
+  .examples-header p {
+    font-size: 17px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .example {
+    margin-bottom: 48px;
+    padding-bottom: 48px;
+  }
+
+  .code-content {
+    padding: 20px 16px;
+
+    code {
+      font-size: 13px;
+    }
+  }
+
+  .execution code {
+    font-size: 13px;
+  }
+}
