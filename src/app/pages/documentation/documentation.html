@@ -1,1 +1,92 @@
-<p>documentation works!</p>
+<section class="documentation">
+  <div class="container">
+
+    <div class="docs-layout">
+
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+
+        <h2>Documentation</h2>
+
+        <nav aria-label="Documentation navigation">
+
+          @for (section of sections; track section.id) {
+            <a [attr.href]="'#' + section.id">
+              {{ section.title }}
+            </a>
+          }
+
+        </nav>
+
+      </aside>
+
+      <!-- Documentation Content -->
+
+      <main class="docs-main">
+
+        <header class="docs-header">
+
+          <span class="section-label">
+            TECHNICAL REFERENCE
+          </span>
+
+          <h1>
+            TestOrchestra
+            <span>Documentation</span>
+          </h1>
+
+          <p>
+            Explore the architecture, syntax, configuration
+            and technical capabilities of TestOrchestra.
+          </p>
+
+        </header>
+
+        <!-- Documentation Sections -->
+
+        @for (section of sections; track section.id) {
+
+          <section
+            class="docs-section"
+            [id]="section.id"
+          >
+
+            <h2>{{ section.title }}</h2>
+
+            <p>{{ section.description }}</p>
+
+            @if (section.details) {
+              <ul>
+                @for (detail of section.details; track detail) {
+                  <li>{{ detail }}</li>
+                }
+              </ul>
+            }
+
+            @if (section.code) {
+              <div class="code-block">
+                <pre><code>{{ section.code }}</code></pre>
+              </div>
+            }
+
+            @if (section.note) {
+              <div class="info-box">
+
+                <strong>Note</strong>
+
+                <p>{{ section.note }}</p>
+
+              </div>
+            }
+
+          </section>
+
+        }
+
+      </main>
+
+    </div>
+
+  </div>
+</section>
